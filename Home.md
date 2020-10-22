@@ -2,6 +2,9 @@
  uhh.. Very easy to use
 
 This is how it looks
-![imgur](https://imgur.com/tFcM16t)
+
+![](https://i.imgur.com/tFcM16t.png)
+
 This is how the output looks
-![imgur](https://imgur.com/7iwL3Md)
+
+![](https://i.imgur.com/7iwL3Md.png)
